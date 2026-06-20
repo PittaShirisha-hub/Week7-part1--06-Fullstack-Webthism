@@ -441,7 +441,7 @@ Update Status
 
 **Shirisha Pitta**
 
-B.Tech - Computer Science Engineering
+B.Tech - Computer Science Engineering(Artificial Intelligence and Machine Learning)
 
 Vignan Institute of Management and Technology for Women
 
