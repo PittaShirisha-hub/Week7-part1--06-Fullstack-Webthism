@@ -329,7 +329,9 @@ Create a `.env` file inside the backend folder.
 ```env
 PORT=5000
 
-MONGO_URI=your_mongodb_connection_string
+MONGO_URI=mongodb+srv://admin:Admin12345@cluster0.oheks6m.mongodb.net/serviceBookingDB?retryWrites=true&w=majority&appName=Cluster0
+
+JWT_SECRET=mysecretkey
 ```
 
 ---
